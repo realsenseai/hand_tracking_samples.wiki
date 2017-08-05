@@ -48,6 +48,11 @@
 
 - The software runs on x86 CPU.  There is only minimal optimizations within the code in order to achieve a reasonable frame rate on a typical PC.   In particular, there is a minor amount of SIMD vectorization in some of the CNN propagation and a background thread is utilized during hand tracking runtime to keep the main thread at full fps.  This was intentional in order to keep the code as simple as possible.  The goal of this open source repo is to maximize the educational benefit to a wide audience of students and researchers interested in hand pose estimation.   Not everyone in the CV or ML community (or the game industry for that matter) will be familiar with heavily optimized low level C++ code like you see in typical graphics engines.
 
+*also i just realized while using this tool
+essentially just record a section of video where you're holding the same pose
+at the beginning, make it easy to recognize the pose, then rotate your hand to mask parts and in the annotator just lock the pose, lol*
+
+- Yup Justin.  you got it.
 
 *Are there any plans for Unity or Unreal Engine support?*  
 
